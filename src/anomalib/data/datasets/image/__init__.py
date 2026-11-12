@@ -32,6 +32,7 @@ from .bmad import BMADDataset
 from .btech import BTechDataset
 from .datumaro import DatumaroDataset
 from .folder import FolderDataset
+from .isp_ad import ISPADDataset
 from .kaputt import KaputtDataset
 from .kolektor import KolektorDataset
 from .mpdd import MPDDDataset
@@ -49,6 +50,7 @@ __all__ = [
     "BTechDataset",
     "DatumaroDataset",
     "FolderDataset",
+    "ISPADDataset",
     "KaputtDataset",
     "KolektorDataset",
     "MPDDDataset",

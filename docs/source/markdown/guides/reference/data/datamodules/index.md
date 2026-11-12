@@ -42,6 +42,13 @@ Datumaro format datamodule (compatible with Intel Geti™).
 Custom folder-based datamodule for organizing your own image dataset.
 :::
 
+:::{grid-item-card} ISP-AD
+:link: image/isp_ad
+:link-type: doc
+
+Industrial Screen Printing Anomaly Detection dataset datamodule.
+:::
+
 :::{grid-item-card} Kaputt
 :link: image/kaputt
 :link-type: doc

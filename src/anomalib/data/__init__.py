@@ -51,6 +51,7 @@ from .datamodules.base import AnomalibDataModule
 from .datamodules.depth import ADAM3D, DepthDataFormat, Folder3D, MVTec3D
 from .datamodules.image import (
     BMAD,
+    ISPAD,
     MPDD,
     VAD,
     AutoVI,
@@ -78,6 +79,7 @@ from .datasets.image import (
     BTechDataset,
     DatumaroDataset,
     FolderDataset,
+    ISPADDataset,
     KaputtDataset,
     KolektorDataset,
     MPDDDataset,
@@ -187,6 +189,7 @@ __all__ = [
     "BTech",
     "Datumaro",
     "Folder",
+    "ISPAD",
     "Kaputt",
     "Kolektor",
     "MPDD",
@@ -207,6 +210,7 @@ __all__ = [
     "BTechDataset",
     "DatumaroDataset",
     "FolderDataset",
+    "ISPADDataset",
     "KaputtDataset",
     "KolektorDataset",
     "MPDDDataset",

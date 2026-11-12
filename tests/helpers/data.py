@@ -345,6 +345,24 @@ class DummyImageDatasetGenerator(DummyDatasetGenerator):
         self.min_size = min_size
         self.image_generator = DummyImageGenerator(image_shape=image_shape, rng=self.rng)
 
+    def _generate_dummy_isp_ad_dataset(self) -> None:
+        """Generate the ISP-AD unsupervised image layout."""
+        root = self.dataset_root / "unsupervised" / "LSM_1"
+        for directory, count in (
+            ("train/good", self.num_train),
+            ("train/good_reduced", self.num_train),
+            ("test/good", self.num_test),
+        ):
+            for i in range(count):
+                self.image_generator.generate_image(LabelName.NORMAL, root / directory / f"{i:03}.png")
+        for group in ("area", "points"):
+            for i in range(self.num_test):
+                self.image_generator.generate_image(
+                    LabelName.ABNORMAL,
+                    root / "test" / group / f"{i:03}.png",
+                    root / "ground_truth" / group / f"{i:03}.png",
+                )
+
     def _generate_dummy_datumaro_dataset(self) -> None:
         """Generates dummy Datumaro dataset in a temporary directory."""
         # generate images

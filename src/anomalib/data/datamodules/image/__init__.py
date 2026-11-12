@@ -11,6 +11,7 @@ anomaly detection. The following data modules are available:
 - ``BTech``: BTech Surface Defect Dataset
 - ``Datumaro``: Dataset in Datumaro format (Intel Geti™ export)
 - ``Folder``: Custom folder structure with normal/abnormal images
+- ``ISPAD``: Industrial Screen Printing Anomaly Detection Dataset
 - ``Kaputt``: Kaputt Dataset for Visual Defect Detection in Logistics
 - ``Kolektor``: Kolektor Surface-Defect Dataset
 - ``MPDD``: Metal Parts Defect Detection Dataset
@@ -38,6 +39,7 @@ from .bmad import BMAD
 from .btech import BTech
 from .datumaro import Datumaro
 from .folder import Folder
+from .isp_ad import ISPAD
 from .kaputt import Kaputt
 from .kolektor import Kolektor
 from .mpdd import MPDD
@@ -81,6 +83,7 @@ class ImageDataFormat(str, Enum):
     DATUMARO = "datumaro"
     FOLDER = "folder"
     FOLDER_3D = "folder_3d"
+    ISP_AD = "isp_ad"
     KAPUTT = "kaputt"
     KOLEKTOR = "kolektor"
     MPDD = "mpdd"
@@ -101,6 +104,7 @@ __all__ = [
     "BTech",
     "Datumaro",
     "Folder",
+    "ISPAD",
     "Kaputt",
     "Kolektor",
     "MPDD",
